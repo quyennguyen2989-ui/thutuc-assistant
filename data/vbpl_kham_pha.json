@@ -1,6 +1,6 @@
 {
- "tao_luc": "2026-12-01T01:02:19+07:00",
- "so_sanh_duoc": 174929,
+ "tao_luc": "2026-12-02T01:02:19+07:00",
+ "so_sanh_duoc": 174958,
  "so_ky_hieu_da_tim": 445,
  "van_ban": [
   {
@@ -1538,7 +1538,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-54-2025-nq-hdnd-quy-dinh-tieu-chi-thanh-lap-to-bao-ve-an-ninh-trat-tu-tieu-chi-ve-so-luong-thanh-vien-to-bao-ve-an-ninh-trat-tu-muc-ho-tro-boi-duong-va-muc-chi-doi-voi-luc-luong-tham-gia-bao-ve-an-ninh-trat-tu-o-co-so-tren-dia-ban-thanh-pho-ho-chi-minh--184452",
-   "sheet": 18,
+   "sheet": 19,
    "lastmod": "2026-04-15",
    "so_ky_hieu": "54/2025/NQ-HĐND",
    "theo_tu_khoa": true
@@ -2420,7 +2420,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-75-2008-qd-ttg-ve-viec-phe-duyet-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-mo-dam-bich-ve-mien-thi-thuc-cho-nguoi-mang-ho-chieu-ngoai-giao-va-ho-chieu-cong-vu--24172",
-   "sheet": 4,
+   "sheet": 5,
    "lastmod": "2026-04-02",
    "so_ky_hieu": "75/2008/QĐ-TTg",
    "theo_tu_khoa": true
@@ -4885,7 +4885,7 @@
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-so-60-2026-tt-bkhcn-quy-dinh-ve-yeu-cau-tinh-nang-ky-thuat-cua-he-thong-thong-tin-giai-quyet-thu-tuc-hanh-chinh-huong-dan-viec-do-luong-thong-ke-danh-gia-chat-luong-cua-he-thong-thong-tin-giai-quyet-thu-tuc-hanh-chinh--e46a9120-d72f-11f1-a785-69b9beda7fea",
    "sheet": 1,
-   "lastmod": "2026-11-03",
+   "lastmod": "2026-11-30",
    "so_ky_hieu": "60/2026/TT-BKHCN",
    "theo_tu_khoa": false
   },
