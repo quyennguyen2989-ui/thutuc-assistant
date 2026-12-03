@@ -1,6 +1,6 @@
 {
- "tao_luc": "2026-12-03T01:02:19+07:00",
- "so_sanh_duoc": 175003,
+ "tao_luc": "2026-12-04T01:02:18+07:00",
+ "so_sanh_duoc": 175047,
  "so_ky_hieu_da_tim": 445,
  "van_ban": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/chi-thi-55-ct-ub-ncvx-nam-1995-ve-quan-ly-cac-loai-vu-khi-tho-so-va-cong-cu-ho-tro-do-uy-ban-nhan-dan-thanh-pho-ho-chi-minh-ban-hanh--91440",
-   "sheet": 19,
+   "sheet": 20,
    "lastmod": "2026-04-11",
    "so_ky_hieu": null,
    "theo_tu_khoa": true
@@ -397,7 +397,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-xuat-canh-nhap-canh-cua-cong-dan-viet-nam-va-luat-nhap-canh-xuat-canh-qua-canh-cu-tru-cua-nguoi-nuoc-ngoai-tai-viet-nam-so-23-2023-qh15--162469",
-   "sheet": 3,
+   "sheet": 4,
    "lastmod": "2026-04-06",
    "so_ky_hieu": "23/2023/QH15",
    "theo_tu_khoa": true
@@ -2434,7 +2434,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-76-2008-qd-ttg-ve-viec-phe-duyet-hiep-dinh-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-va-chinh-phu-nuoc-cong-hoa-ang-go-la-ve-mien-thi-thuc-cho-nguoi-mang-ho-chieu-ngoai-giao-ho-chieu-cong-vu--24171",
-   "sheet": 4,
+   "sheet": 5,
    "lastmod": "2026-04-02",
    "so_ky_hieu": "76/2008/QĐ-TTg",
    "theo_tu_khoa": true
