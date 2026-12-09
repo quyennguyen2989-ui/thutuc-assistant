@@ -1,5 +1,5 @@
 {
- "tao_luc": "2026-12-09T01:01:55+07:00",
+ "tao_luc": "2026-12-10T01:01:55+07:00",
  "so_sanh_duoc": 20000,
  "so_ky_hieu_da_tim": 444,
  "van_ban": [
@@ -1271,13 +1271,6 @@
    "theo_tu_khoa": true
   },
   {
-   "url": "https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-379-2024-nq-hdnd-quy-dinh-chuc-danh-muc-phu-cap-viec-kiem-nhiem-chuc-danh-nguoi-hoat-dong-khong-chuyen-trach-o-cap-xa-o-thon-to-dan-pho-muc-khoan-kinh-phi-hoat-dong-cua-to-chuc-chinh-tri-xa-hoi-o-cap-xa-muc-phu-cap-kiem-nhiem-va-muc-ho-tro-hang-thang-doi-voi-nguoi-truc-tiep-tham-gia-hoat-dong-o-thon-to-dan-pho-tren-dia-ban-tinh-hoa-binh--166449",
-   "sheet": 4,
-   "lastmod": "2026-07-09",
-   "so_ky_hieu": null,
-   "theo_tu_khoa": true
-  },
-  {
    "url": "https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-39-2025-nq-hdnd-quy-dinh-chinh-sach-doi-voi-nguoi-hoat-dong-khong-chuyen-trach-va-cac-doi-tuong-cong-tac-o-cap-xa-o-thon-to-dan-pho-tren-dia-ban-tinh-dong-nai--d5f03390-9f8d-11f1-a8a8-09a49f484f49",
    "sheet": 4,
    "lastmod": "2026-09-02",
@@ -1379,20 +1372,6 @@
    "url": "https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-47-2026-nq-hdnd-quy-dinh-muc-phu-cap-viec-kiem-nhiem-chuc-danh-so-luong-chuc-danh-va-mot-so-che-do-chinh-sach-doi-voi-nguoi-hoat-dong-khong-chuyen-trach-nguoi-tham-gia-hoat-dong-o-ap-khom-khu-pho-tren-dia-ban-tinh-an-giang--a45adb90-d805-11f1-b84a-a1aa1bb6f0f6",
    "sheet": 3,
    "lastmod": "2026-12-03",
-   "so_ky_hieu": null,
-   "theo_tu_khoa": true
-  },
-  {
-   "url": "https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-49-2026-nq-hdnd-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-le-phi-ho-tich-tren-dia-ban-tinh-tay-ninh--a537e8c0-7697-11f1-9dc8-a9ad77f37e20",
-   "sheet": 4,
-   "lastmod": "2026-07-09",
-   "so_ky_hieu": null,
-   "theo_tu_khoa": true
-  },
-  {
-   "url": "https://vbpl.vn/van-ban/chi-tiet/nghi-quyet-so-51-2026-nq-hdnd-ban-hanh-quy-dinh-ve-tieu-chi-thanh-lap-tieu-chi-so-luong-thanh-vien-va-cac-che-do-chinh-sach-dieu-kien-bao-dam-hoat-dong-cua-to-bao-ve-an-ninh-trat-tu-tren-dia-ban-tinh-tay-ninh--c1282950-7697-11f1-a249-5bf0aac5b0f2",
-   "sheet": 4,
-   "lastmod": "2026-07-09",
    "so_ky_hieu": null,
    "theo_tu_khoa": true
   },
@@ -1908,6 +1887,13 @@
    "theo_tu_khoa": true
   },
   {
+   "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-108-2026-qd-ubnd-ve-viec-ban-hanh-quy-che-to-chuc-va-hoat-dong-thon-ban-khu-pho-tren-dia-ban-thanh-pho-quang-ninh--bd46ad50-f3b2-11f1-9182-a1ae609bac69",
+   "sheet": 3,
+   "lastmod": "2026-12-09",
+   "so_ky_hieu": null,
+   "theo_tu_khoa": true
+  },
+  {
    "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-109-2026-qd-ubnd-quy-dinh-ve-so-luong-quy-trinh-xet-chon-hop-dong-trach-nhiem-doi-voi-cong-tac-vien-dan-so-thon-buon-to-dan-pho-tren-dia-ban-tinh-dak-lak--92e16f90-be43-11f1-99c9-cbfc2752cdb7",
    "sheet": 3,
    "lastmod": "2026-10-10",
@@ -2245,7 +2231,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-24-2019-qd-ubnd-ban-hanh-quy-che-to-chuc-va-hoat-dong-cua-ap-khu-pho-tren-dia-ban-tinh-tay-ninh--136066",
-   "sheet": 3,
+   "sheet": 4,
    "lastmod": "2026-09-19",
    "so_ky_hieu": null,
    "theo_tu_khoa": true
@@ -2490,7 +2476,7 @@
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-44-2019-qd-ubnd-ban-hanh-quy-che-ve-to-chuc-va-hoat-dong-cua-ap-khu-pho-tren-dia-ban-tinh-long-an--138388",
-   "sheet": 3,
+   "sheet": 4,
    "lastmod": "2026-09-19",
    "so_ky_hieu": null,
    "theo_tu_khoa": true
@@ -2571,6 +2557,13 @@
    "lastmod": "2026-10-30",
    "so_ky_hieu": "49/2026/QĐ-UBND",
    "theo_tu_khoa": false
+  },
+  {
+   "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-51-2024-qd-ubnd-ban-hanh-quy-che-to-chuc-hoat-dong-va-phan-loai-thon-ban-khu-pho-tren-dia-ban-tinh-quang-ninh--170934",
+   "sheet": 3,
+   "lastmod": "2026-12-09",
+   "so_ky_hieu": null,
+   "theo_tu_khoa": true
   },
   {
    "url": "https://vbpl.vn/van-ban/chi-tiet/quyet-dinh-so-51-2026-qd-ubnd-quy-dinh-chi-tiet-tieu-chuan-trinh-tu-thu-tuc-ho-so-va-cach-thuc-danh-gia-binh-xet-cac-danh-hieu-gia-dinh-van-hoa-thon-to-dan-pho-van-hoa-xa-phuong-dac-khu-tieu-bieu-tren-dia-ban-tinh-quang-ngai--24e2a310-8595-11f1-afb5-65d10b10d679",
