@@ -715,6 +715,15 @@
  },
  {
   "nguon": "tphcm",
+  "so_ky_hieu": "100/2026/NQ-HĐND",
+  "url": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/nghi-quyet/so/100-2026-nq-hdnd/ngay/30-10-2026/noi-dung/50445",
+  "tep": "100-2026-nq-hdnd-tphcm.txt",
+  "pdf": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/nghi-quyet/so/100-2026-nq-hdnd/ngay/30-10-2026/tai-ve/50445",
+  "ky_tu": 8635,
+  "lay_luc": "2026-12-14T15:07:01+00:00"
+ },
+ {
+  "nguon": "tphcm",
   "so_ky_hieu": "101/2026/QĐ-UBND",
   "url": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/101-2026-qd-ubnd/ngay/20-11-2026/noi-dung/50399",
   "tep": "101-2026-qd-ubnd-tphcm.txt",
@@ -793,5 +802,14 @@
   "pdf": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/57-2026-qd-ctubnd/ngay/29-07-2026/tai-ve/49663",
   "ky_tu": 25083,
   "lay_luc": "2026-11-03T13:43:41+07:00"
+ },
+ {
+  "nguon": "tphcm",
+  "so_ky_hieu": "97/2026/NQ-HĐND",
+  "url": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/nghi-quyet/so/97-2026-nq-hdnd/ngay/30-10-2026/noi-dung/50442",
+  "tep": "97-2026-nq-hdnd-tphcm.txt",
+  "pdf": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/nghi-quyet/so/97-2026-nq-hdnd/ngay/30-10-2026/tai-ve/50442",
+  "ky_tu": 3832,
+  "lay_luc": "2026-12-14T15:07:05+00:00"
  }
 ]
