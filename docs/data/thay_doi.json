@@ -1,5 +1,15 @@
 [
  {
+  "run_at": "2026-12-27T06:44:59+00:00",
+  "kind": "chinh_thuc",
+  "record_id": 2139848668,
+  "change_type": "moi",
+  "diff": {
+   "_ten": "121/2026/QĐ-UBND: Ban hành Quy chế phối hợp đảm bảo an ninh, trật tự, an toàn giao thông, phòng cháy, chữa cháy và cứu nạn, cứu hộ trong phạm vi công trình đường hầm sông Sài Gòn, Thành phố Hồ Chí",
+   "_nguon": "tphcm"
+  }
+ },
+ {
   "run_at": "2026-12-17T01:02:02+07:00",
   "kind": "tthc_qg",
   "record_id": 1000253,
@@ -5224,18 +5234,6 @@
    "doi_tuong": {
     "cu": "Công dân Việt Nam; Cán bộ, công chức, viên chức",
     "moi": "Cán bộ, công chức, viên chức; Công dân Việt Nam"
-   }
-  }
- },
- {
-  "run_at": "2026-12-15T01:02:13+07:00",
-  "kind": "tthc_qg",
-  "record_id": 3000722,
-  "change_type": "thay_doi",
-  "diff": {
-   "ket_qua": {
-    "cu": "- Bản điện tử Giấy khai sinh được cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Tư pháp. Bản chính và bản sao giấy khai sinh trả cho người yêu cầu tại Bộ phận một cửa của cơ quan giải quyết đăng ký khai sinh.\n- Kết quả giải quyết đăng ký thường trú được gửi cho người yêu cầu và cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Công an. Bản giấy Thông báo kết quả giải quyết đăng ký cư trú được trả cho người yêu cầu theo cách thức đã lựa chọn tại Tờ khai.\n- Kết quả giải quyết cấp thẻ bảo hiểm y tế cho trẻ em dưới 6 tuổi được gửi cho người yêu cầu và cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Tài chính. Thẻ bảo hiểm y tế được trả cho người yêu cầu theo cách thức đã lựa chọn tại Tờ khai.\n- Kết quả giải quyết cấp thẻ căn cước cho trẻ em dưới 6 tuổi được gửi cho người yêu cầu và cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Công an. Thẻ căn cước được trả cho người yêu cầu theo cách thức đã lựa chọn tại Tờ khai.",
-    "moi": "- Bản điện tử Giấy khai sinh được cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Tư pháp. Bản chính và bản sao giấy khai sinh trả cho người yêu cầu tại Bộ phận một cửa của cơ quan giải quyết đăng ký khai sinh.\n- Kết quả giải quyết cấp thẻ bảo hiểm y tế cho trẻ em dưới 6 tuổi được gửi cho người yêu cầu và cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Tài chính. Thẻ bảo hiểm y tế được trả cho người yêu cầu theo cách thức đã lựa chọn tại Tờ khai.\n- Kết quả giải quyết đăng ký thường trú được gửi cho người yêu cầu và cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Công an. Bản giấy Thông báo kết quả giải quyết đăng ký cư trú được trả cho người yêu cầu theo cách thức đã lựa chọn tại Tờ khai.\n- Kết quả giải quyết cấp thẻ căn cước cho trẻ em dưới 6 tuổi được gửi cho người yêu cầu và cập nhật vào kho quản lý dữ liệu điện tử của người yêu cầu trên Cổng Dịch vụ công quốc gia, ứng dụng VNeID và Hệ thống thông tin giải quyết TTHC của Bộ Công an. Thẻ căn cước được trả cho người yêu cầu theo cách thức đã lựa chọn tại Tờ khai."
    }
   }
  }

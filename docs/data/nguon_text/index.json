@@ -742,6 +742,16 @@
  },
  {
   "nguon": "tphcm",
+  "so_ky_hieu": "121/2026/QĐ-UBND",
+  "url": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/121-2026-qd-ubnd/ngay/18-12-2026/noi-dung/50494",
+  "tep": null,
+  "pdf": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/121-2026-qd-ubnd/ngay/18-12-2026/tai-ve/50494",
+  "ky_tu": 0,
+  "lay_luc": "2026-12-27T06:55:28+00:00",
+  "ly_do": "tải https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/121-2026-qd-ubnd/ngay/18-12-2026/tai-ve/50494 thất bại sau 3 lần (<urlopen error timed out>) và qua trình duyệt (APIRequestContext.get: Timeout 90000ms exceeded.\nCall log:\n  - → GET https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/121-2026-qd-ubnd/ngay/18-12-2026/tai-ve/50494\n    - user-agent: thutuc-assistant/0.1 (open-source, cong cu tra cuu van ban cho can bo dan cu)\n    - accept: application/pdf, */*;q=0.8\n    - accept-encoding: gzip,deflate,br\n)"
+ },
+ {
+  "nguon": "tphcm",
   "so_ky_hieu": "15/2026/NQ-HĐND",
   "url": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/nghi-quyet/so/15-2026-nq-hdnd/ngay/19-06-2026/noi-dung/49506",
   "tep": "15-2026-nq-hdnd-tphcm.txt",
