@@ -1,5 +1,15 @@
 [
  {
+  "run_at": "2026-12-31T07:33:50+00:00",
+  "kind": "chinh_thuc",
+  "record_id": 1115275827,
+  "change_type": "moi",
+  "diff": {
+   "_ten": "120/2026/QĐ-UBND: Quy định về đường giao thông để phương tiện chữa cháy thực hiện nhiệm vụ chữa cháy tại nơi có nhà ở nhiều tầng, nhiều căn hộ của cá nhân để cho thuê trên địa bàn Thành phố Hồ C",
+   "_nguon": "tphcm"
+  }
+ },
+ {
   "run_at": "2026-12-27T06:44:59+00:00",
   "kind": "chinh_thuc",
   "record_id": 2139848668,
@@ -5222,18 +5232,6 @@
      "Thông tư số 108/2026/TT-BCA ngày 29/6/2026 của Bộ trưởng Bộ Công an quy định về sát hạch, cấp giấy phép lái xe; cấp, sử dụng giấy phép lái xe quốc tế.",
      "Thông tư số 154/2025/TT-BTC ngày 31/12/2025 của Bộ Tài chính quy định mức thu, chế độ thu, nộp phí sát hạch lái xe, lệ phí cấp bằng, chứng chỉ được hoạt động trên các loại phương tiện và lệ phí đăng ký, cấp biển xe máy chuyên dùng"
     ]
-   }
-  }
- },
- {
-  "run_at": "2026-12-15T01:02:13+07:00",
-  "kind": "tthc_qg",
-  "record_id": 1115979,
-  "change_type": "thay_doi",
-  "diff": {
-   "doi_tuong": {
-    "cu": "Công dân Việt Nam; Cán bộ, công chức, viên chức",
-    "moi": "Cán bộ, công chức, viên chức; Công dân Việt Nam"
    }
   }
  }
